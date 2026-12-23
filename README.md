@@ -40,7 +40,7 @@ class Jiayou:
 **EMNLP 2025** · [Pluralistic Alignment for Healthcare: A Role-Driven Framework](https://aclanthology.org/2025.emnlp-main.1596/)  
 Introduces **ETHOSAGENTS**, a framework that simulates different roles and values to help language models respond to the diverse perspectives found in healthcare.
 
-**EMNLP 2026** · [VISPA: Pluralistic Alignment via Automatic Value Selection and Activation](https://arxiv.org/abs/2601.12758)  
+**EMNLP 2026** · [VISPA: Pluralistic Alignment via Automatic Value Selection and Activation](https://aclanthology.org/2026.emnlp-main.2173/)  
 Introduces **VISPA**, a training-free approach that selects relevant values and steers a model's internal activations to better reflect them in its responses.
 
 ### 🤝 Connect with me
